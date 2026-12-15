@@ -19,7 +19,6 @@ import jakarta.inject.Inject;
 
 import java.util.Base64;
 import java.util.List;
-import java.util.Optional;
 
 import static io.trino.spi.StandardErrorCode.GENERIC_INTERNAL_ERROR;
 import static java.util.Objects.requireNonNull;

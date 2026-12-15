@@ -65,22 +65,4 @@ public class FlightSqlPageSourceProvider
         }
         return new FlightSqlPageSource(reader, pageBuilder, handles.build());
     }
-
-    public static class Factory
-            implements ConnectorPageSourceProviderFactory
-    {
-        private final FlightSqlPageSourceProvider provider;
-
-        @Inject
-        public Factory(FlightSqlPageSourceProvider provider)
-        {
-            this.provider = requireNonNull(provider, "provider is null");
-        }
-
-        @Override
-        public ConnectorPageSourceProvider createPageSourceProvider()
-        {
-            return provider;
-        }
-    }
 }

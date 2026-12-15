@@ -7,7 +7,6 @@ import io.trino.spi.connector.ConnectorSplit;
 
 import java.util.Optional;
 
-import static io.airlift.slice.SizeOf.estimatedSizeOf;
 import static io.airlift.slice.SizeOf.instanceSize;
 import static io.airlift.slice.SizeOf.sizeOf;
 import static java.util.Objects.requireNonNull;

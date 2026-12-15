@@ -53,7 +53,6 @@ import static java.util.Objects.requireNonNull;
 
 public class ArrowToTrinoPageBuilder
 {
-    private static final long MICROS_PER_DAY = 86_400_000_000L;
     private static final long MILLIS_PER_DAY = 86_400_000L;
 
     public Page build(VectorSchemaRoot root, List<Type> trinoTypes, List<String> arrowFieldNames)

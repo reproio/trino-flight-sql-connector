@@ -86,16 +86,6 @@ public class FlightSqlClient
         return params;
     }
 
-    public BufferAllocator allocator()
-    {
-        return allocator;
-    }
-
-    public FlightSqlConfig config()
-    {
-        return config;
-    }
-
     public AdbcConnection openConnection()
             throws AdbcException
     {
